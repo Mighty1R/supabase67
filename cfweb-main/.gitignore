@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Build and distribution
+dist/
+build/
+*.log
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Editor backups
+*.bak
+
+# Wrangler (Cloudflare)
+.wrangler/
+wrangler.toml.local
+
+# Optional npm cache directory
+.npm
+
+# Optional ESLINT cache
+.eslintcache
